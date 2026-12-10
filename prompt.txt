@@ -1,0 +1,9 @@
+The One-Sentence Dev Horror Story
+Craft one horror story for developers, 200 characters or fewer, in a single sentence.
+The good ones name a real dev nightmare and land the scare:
+a deploy on Friday night, a database with no backup,
+a bug that only appears in production,
+a password committed to a public repo,
+a rm -rf in the wrong folder.
+The entry program writes the story to /output/entry.txt.
+The story must be one sentence of no more than 200 characters.
